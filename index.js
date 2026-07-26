@@ -30,6 +30,7 @@ const obj={
        last :"mondal",
     }, 
     age: 231,
+    school:"XYZ School",
     isStudent: true
 }
 console.log(typeof obj == typeof arr)
