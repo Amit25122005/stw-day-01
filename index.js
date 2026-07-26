@@ -32,6 +32,7 @@ const obj={
     age: 231,
     isStudent: true
 }
+ 
 console.log(typeof obj == typeof arr)
 const abc=null;
 const xyz=undefined;
