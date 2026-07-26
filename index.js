@@ -26,10 +26,11 @@ console.log("Your name is:", input)
 console.log(typeof arr)
 const obj={
     name:{
-       first = "amit",
-       last = "mondal",
+       first : "amit",
+       last :"mondal",
     }, 
     age: 231,
+    school:"XYZ School",
     isStudent: true
 }
 console.log(typeof obj == typeof arr)
@@ -39,4 +40,39 @@ console.log(abc==xyz)
 console.log(xyz)
 console.log(obj.name)
 console.log(obj.school)
-console.log(obj.school.name)
+// console.log(obj.school.name)
+console.log('5'!=5)
+console.log('5'!==5)
+if(2>5){
+    console.log("Mathematics is Wrong.")
+}
+else{
+    console.log("This will print.")
+    if(undefined){                           //null and undefined is also a false value.
+        console.log("Will it print?")
+    }
+    const str=''
+    if(str){                                 //Empty string will take a false value.
+        console.log("Will it print?")
+    }
+    let confusion = 500*'abc'
+    console.log(confusion)
+    if(str|| confusion){
+        console.log("Will it print?")
+    }
+}
+const mark={
+    math:90,
+    phys:75,
+    chem:85,
+    practical:{
+        phy:40
+    }
+}
+let total=mark.math+mark.phys+mark.chem
+total += (mark.practical+mark.practical.phy)|| 0
+console.log(total)
+console.log(5+parseInt('4a'))         //parseInt , parseFloat...
+console.log((0.1+0.2).toFixed(2))
+const newchar='Amit'
+console.log(newchar.toLowerCase()=='amit')
